@@ -1,0 +1,6 @@
+{
+  "name": "골목컷 - 인하대 후문 식사 탐색 & 동선",
+  "description": "인하대 후문 식사 목적 탐색, 골목 코스 추천, 10초 한줄기록, 내 식사 후보 & 최적 도보 동선 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
